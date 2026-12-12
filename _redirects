@@ -1,0 +1,19 @@
+# Old Squarespace pages -> new pages (permanent, keeps Google ranking)
+/home              /                    301
+/about             /#gate-h             301
+/photo-portfolio   /                    301
+/portfolio-1       /                    301
+/portfolio         /                    301
+/new-dropdown      /weddings            301
+/new-dropdown-1    /                    301
+/wedding-portfolio /weddings            301
+/wedding-inquiry   /weddings#inquire    301
+/events-portfolio  /events              301
+/event-inquiry     /events#inquire      301
+/portrait-sessions /portraits           301
+/portrait-inquiry  /portraits#inquire   301
+/inquire           /weddings#inquire    301
+/bookings-acuity-old /                  301
+/business-videos   /                    301
+/store             /                    301
+/terms-of-service-2-2 /terms            301
