@@ -11,10 +11,10 @@
   });
   var NICHES=['weddings','quinceaneras','events','portraits'];var PAGE=document.body.getAttribute('data-page');
   var CFG={
-    weddings:{word:'your wedding.',bg:'/img/dusk.webp',cta:'Check your date',date:'Wedding date',venue:'Venue or town',note:'What matters most to you about the day?',cov:true},
-    quinceaneras:{word:'her celebration.',bg:'/img/eventsHero.webp',cta:'Check your date',date:'Party date',venue:'Venue or town',note:'Theme, court size, surprises I shouldn’t miss',cov:true},
-    events:{word:'your celebration.',bg:'/img/poolside.webp',cta:'Check your date',date:'Event date',venue:'Venue or town',note:'What are you celebrating, and roughly how many guests?',cov:true},
-    portraits:{word:'your session.',bg:'/img/maternity.webp',cta:'Plan a session',date:'Preferred date',venue:'Location idea',note:'Who’s in the photos, and what are they for?',cov:false}
+    weddings:{word:'your wedding.',bg:'img/dusk.webp',cta:'Check your date',date:'Wedding date',venue:'Venue or town',note:'What matters most to you about the day?',cov:true},
+    quinceaneras:{word:'her celebration.',bg:'img/eventsHero.webp',cta:'Check your date',date:'Party date',venue:'Venue or town',note:'Theme, court size, surprises I shouldn’t miss',cov:true},
+    events:{word:'your celebration.',bg:'img/poolside.webp',cta:'Check your date',date:'Event date',venue:'Venue or town',note:'What are you celebrating, and roughly how many guests?',cov:true},
+    portraits:{word:'your session.',bg:'img/maternity.webp',cta:'Plan a session',date:'Preferred date',venue:'Location idea',note:'Who’s in the photos, and what are they for?',cov:false}
   };
   var top=document.getElementById('top'),dock=document.getElementById('dock'),shared=document.getElementById('shared');
   var views=[].slice.call(document.querySelectorAll('[data-view]'));
