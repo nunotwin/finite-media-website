@@ -77,7 +77,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .gate .intro .label{color:#D3B47A;letter-spacing:.16em;font-size:var(--step--1);line-height:1.8}
 .doors{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:10px;padding-bottom:28px;flex:1}
 .door{grid-column:span 5}
-.door:nth-child(1),.door:nth-child(4){grid-column:span 7}
+.door:nth-child(1),.door:nth-child(3){grid-column:span 7}
+.door:nth-child(n+3){min-height:clamp(340px,46vh,460px)}
 .door{position:relative;display:block;overflow:hidden;text-decoration:none;color:var(--paper);min-height:clamp(300px,38vh,420px);background:#1d1b18}
 .door img,.door video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.7,.2,1),filter .6s}
 .door::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,15,13,0) 30%,rgba(16,15,13,.86) 100%);transition:background .5s}
@@ -90,11 +91,15 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .door:hover .go i{width:44px}
 @media (max-width:1000px){
   .doors{grid-template-columns:1fr 1fr}
-  .door,.door:nth-child(1),.door:nth-child(4){grid-column:auto;min-height:320px}
+  .door,.door:nth-child(1),.door:nth-child(3),.door:nth-child(n+3){grid-column:auto;min-height:320px}
 }
 @media (max-width:560px){
   .doors{grid-template-columns:1fr;gap:8px}
-  .door,.door:nth-child(1),.door:nth-child(4){grid-column:auto;min-height:260px}
+  .door,.door:nth-child(1),.door:nth-child(3),.door:nth-child(n+3){grid-column:auto;min-height:260px}
+  .door:nth-child(4){min-height:400px}
+  /* the family is low in this photo, so on phones its words sit at the top */
+  .door--top .txt{top:0;bottom:auto;padding-top:20px}
+  .door--top::after{background:linear-gradient(0deg,rgba(16,15,13,0) 45%,rgba(16,15,13,.82) 100%)}
   .door .txt{padding:18px 18px 18px;gap:6px}
   .door .go{margin-top:4px}
 }
