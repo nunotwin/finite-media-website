@@ -68,7 +68,7 @@
 
   function onScroll(){
     var y=window.scrollY||0;
-    top.classList.toggle('is-solid',current!=='home'&&y>window.innerHeight*0.6 || current==='home'&&y>window.innerHeight*0.9);
+    top.classList.toggle('is-solid',current!=='home'&&y>window.innerHeight*0.6 || current==='home'&&y>40);
     var inq=document.getElementById('inquire');
     var below=inq?inq.getBoundingClientRect().top>window.innerHeight:false;
     var hero=document.querySelector('[data-view="'+current+'"] .hero');

@@ -94,7 +94,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 }
 @media (max-width:560px){
   .doors{grid-template-columns:1fr;gap:8px}
-  .door,.door:nth-child(1),.door:nth-child(4){grid-column:auto;min-height:210px}
+  .door,.door:nth-child(1),.door:nth-child(4){grid-column:auto;min-height:260px}
   .door .txt{padding:18px 18px 18px;gap:6px}
   .door .go{margin-top:4px}
 }
